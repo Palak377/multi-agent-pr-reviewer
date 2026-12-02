@@ -12,7 +12,7 @@ import requests
 # The backend runs three specialized agents in parallel.
 AGENT_COUNT = 3
 
-DEFAULT_BACKEND_URL = "http://localhost:8000"
+DEFAULT_BACKEND_URL = "https://multi-agent-pr-reviewer-xjhq.onrender.com"
 DEFAULT_MODEL = "meta/llama-3.1-8b-instruct"
 
 # A full review fires several LLM calls, so allow a generous ceiling.
